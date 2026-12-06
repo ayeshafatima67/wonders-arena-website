@@ -292,19 +292,21 @@
       <div class="container">
         <h2 id="equipment-title">Equipment (buy at the club)</h2>
         <p>Equipment cannot be bought online. Come to the club to buy it. Members of 3 or more sports get 50% off these prices.</p>
-        <div class="card-grid">
-          <article class="card product"><span class="icon" aria-hidden="true">&#129689;</span><h3>Swim costume</h3><p class="small">Category: Swim</p><p class="price">Rs. 3,500</p></article>
-          <article class="card product"><span class="icon" aria-hidden="true">&#129351;</span><h3>Swimming goggles</h3><p class="small">Category: Swim</p><p class="price">Rs. 1,200</p></article>
-          <article class="card product"><span class="icon" aria-hidden="true">&#129506;</span><h3>Swim cap</h3><p class="small">Category: Swim</p><p class="price">Rs. 600</p></article>
-          <article class="card product"><span class="icon" aria-hidden="true">&#127934;</span><h3>Tennis racquet</h3><p class="small">Category: Racquet</p><p class="price">Rs. 12,500</p></article>
-          <article class="card product"><span class="icon" aria-hidden="true">&#127992;</span><h3>Badminton racquet</h3><p class="small">Category: Racquet</p><p class="price">Rs. 6,500</p></article>
-          <article class="card product"><span class="icon" aria-hidden="true">&#127934;</span><h3>Squash racquet</h3><p class="small">Category: Racquet</p><p class="price">Rs. 9,000</p></article>
-          <article class="card product"><span class="icon" aria-hidden="true">&#127934;</span><h3>Padel racquet</h3><p class="small">Category: Racquet</p><p class="price">Rs. 14,000</p></article>
-          <article class="card product"><span class="icon" aria-hidden="true">&#127934;</span><h3>Tennis balls (can of 3)</h3><p class="small">Category: Ball</p><p class="price">Rs. 1,800</p></article>
-          <article class="card product"><span class="icon" aria-hidden="true">&#127936;</span><h3>Basketball</h3><p class="small">Category: Ball</p><p class="price">Rs. 4,500</p></article>
-          <article class="card product"><span class="icon" aria-hidden="true">&#127952;</span><h3>Volleyball</h3><p class="small">Category: Ball</p><p class="price">Rs. 3,800</p></article>
-          <article class="card product"><span class="icon" aria-hidden="true">&#9971;</span><h3>Golf starter set</h3><p class="small">Category: Golf</p><p class="price">Rs. 65,000</p></article>
-          <article class="card product"><span class="icon" aria-hidden="true">&#9971;</span><h3>Golf balls (dozen)</h3><p class="small">Category: Golf</p><p class="price">Rs. 4,800</p></article>
+        <div id="equipment-filter" class="filter-bar" role="group" aria-label="Show equipment by category"></div>
+        <p id="filter-status" class="status-text" role="status"></p>
+        <div class="card-grid" id="equipment-grid">
+          <article class="card product" data-category="Swim"><span class="icon" aria-hidden="true">&#129689;</span><h3>Swim costume</h3><p class="small">Category: Swim</p><p class="price">Rs. 3,500</p></article>
+          <article class="card product" data-category="Swim"><span class="icon" aria-hidden="true">&#129351;</span><h3>Swimming goggles</h3><p class="small">Category: Swim</p><p class="price">Rs. 1,200</p></article>
+          <article class="card product" data-category="Swim"><span class="icon" aria-hidden="true">&#129506;</span><h3>Swim cap</h3><p class="small">Category: Swim</p><p class="price">Rs. 600</p></article>
+          <article class="card product" data-category="Racquet"><span class="icon" aria-hidden="true">&#127934;</span><h3>Tennis racquet</h3><p class="small">Category: Racquet</p><p class="price">Rs. 12,500</p></article>
+          <article class="card product" data-category="Racquet"><span class="icon" aria-hidden="true">&#127992;</span><h3>Badminton racquet</h3><p class="small">Category: Racquet</p><p class="price">Rs. 6,500</p></article>
+          <article class="card product" data-category="Racquet"><span class="icon" aria-hidden="true">&#127934;</span><h3>Squash racquet</h3><p class="small">Category: Racquet</p><p class="price">Rs. 9,000</p></article>
+          <article class="card product" data-category="Racquet"><span class="icon" aria-hidden="true">&#127934;</span><h3>Padel racquet</h3><p class="small">Category: Racquet</p><p class="price">Rs. 14,000</p></article>
+          <article class="card product" data-category="Ball"><span class="icon" aria-hidden="true">&#127934;</span><h3>Tennis balls (can of 3)</h3><p class="small">Category: Ball</p><p class="price">Rs. 1,800</p></article>
+          <article class="card product" data-category="Ball"><span class="icon" aria-hidden="true">&#127936;</span><h3>Basketball</h3><p class="small">Category: Ball</p><p class="price">Rs. 4,500</p></article>
+          <article class="card product" data-category="Ball"><span class="icon" aria-hidden="true">&#127952;</span><h3>Volleyball</h3><p class="small">Category: Ball</p><p class="price">Rs. 3,800</p></article>
+          <article class="card product" data-category="Golf"><span class="icon" aria-hidden="true">&#9971;</span><h3>Golf starter set</h3><p class="small">Category: Golf</p><p class="price">Rs. 65,000</p></article>
+          <article class="card product" data-category="Golf"><span class="icon" aria-hidden="true">&#9971;</span><h3>Golf balls (dozen)</h3><p class="small">Category: Golf</p><p class="price">Rs. 4,800</p></article>
         </div>
         <p class="small">Prices are in Pakistani rupees and are indicative. The final price is the price at the club.</p>
       </div>
@@ -339,5 +341,6 @@
       <p class="copyright">&copy; 2026 The Wonders Arena website project &ndash; CSC-114 Introduction to ICT, Bahria University Islamabad &ndash; Glitch Squad.</p>
     </div>
   </footer>
+  <script src="js/filter.js" defer></script>
 </body>
 </html>
