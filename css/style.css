@@ -4,7 +4,7 @@
    Sections: 1 Variables  2 Base  3 Layout  4 Header and navigation
              5 Buttons  6 Hero  7 Cards and grids  8 Tables  9 Forms
              10 Components (details lists, notice board, events)  11 Footer
-             12 Media queries (mobile first)
+             12 Media queries (mobile first)  13 ID selectors
    ===================================================================== */
 
 /* ---------- 1. Variables (colour palette and fonts from the report) ---------- */
@@ -141,7 +141,7 @@ td.num { white-space: nowrap; }
 .field { margin-bottom: 1rem; }
 label, legend { display: block; font-weight: 700; color: var(--ink); margin-bottom: 0.25rem; }
 .hint { font-weight: 400; color: var(--gray); font-size: 0.85rem; }
-input[type="text"], input[type="email"], input[type="tel"], input[type="password"], input[type="number"], select, textarea {
+input[type="text"], input[type="search"], input[type="email"], input[type="tel"], input[type="password"], input[type="number"], select, textarea {
   width: 100%; padding: 0.65rem 0.75rem; font: inherit; color: var(--text);
   border: 2px solid var(--gray); border-radius: 10px; background: var(--white); min-height: 44px;
 }
@@ -224,6 +224,30 @@ fieldset legend { padding: 0 0.4rem; }
   .hero h1 { font-size: 3.2rem; }
   .hero-text, .hero h1, .tagline, .hero .btn-row { max-width: 460px; }
 }
+/* ---------- 13. ID selectors (elements that appear once on a page) ---------- */
+#main { min-height: 55vh; }                       /* keeps the footer low on short pages */
+#site-nav ul { list-style: none; }                /* the menu is one list with no bullets */
+#signup-form, #register-account-form, #contact-form { max-width: 100%; }
+
+/* ---------- 14. Interactive parts (JavaScript features) ---------- */
+[hidden] { display: none !important; }   /* items hidden by the filter and the FAQ search */
+.filter-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0.5rem; }
+.filter-bar:empty, .faq-tools:empty { display: none; }
+.filter-btn {
+  font: inherit; font-weight: 700; min-height: 44px; padding: 0.5rem 1.1rem; cursor: pointer;
+  background: var(--white); color: var(--teal-dark); border: 2px solid var(--teal-dark); border-radius: 999px;
+}
+.filter-btn:hover { background: var(--mint); }
+.filter-btn[aria-pressed="true"] { background: var(--teal-dark); color: var(--white); }
+.status-text { margin: 0.4rem 0 1rem; font-weight: 600; color: var(--teal-dark); }
+.faq-tools { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: flex-end; max-width: 800px; margin-bottom: 1rem; }
+.faq-tools .field { flex: 1 1 240px; margin: 0; }
+.faq-tools .btn { min-height: 44px; }
+.form-card.calc { margin-top: 1.5rem; }
+fieldset + .error { margin: -0.5rem 0 1rem; }
+.form-status { margin-top: 1rem; padding: 0.8rem 1rem; border-radius: var(--radius); }
+.form-status.error { background: #FFF6F5; border: 2px solid var(--error); }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .card-link { transition: none; }
