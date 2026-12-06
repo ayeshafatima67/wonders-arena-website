@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Membership | The Wonders Arena</title>
-  <meta name="description" content="Compare single and family plans, calculate your fee and sign up for The Wonders Arena.">
+  <meta name="description" content="Compare single and family plans, work out your fee with the calculator and sign up for The Wonders Arena.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Open+Sans:wght@400;600;700&amp;display=swap">
@@ -73,6 +73,47 @@
           <li>Sports beyond the 2 included per member are added per month.</li>
           <li>The gym option is added for each member who uses the gym.</li>
         </ol>
+        <form id="calc-form" class="form-card calc" action="#" method="post">
+          <h3>Fee calculator</h3>
+          <p class="small">Enter your details and press Calculate. The gym counts as one of a member&rsquo;s sports, and its fee is added on top.</p>
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="calc-plan">Plan</label>
+              <select id="calc-plan" name="plan">
+                <option value="">Choose a plan</option>
+                <option value="single">Single (1 person)</option>
+                <option value="family">Family (2 to 6 members)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="calc-months">Duration</label>
+              <select id="calc-months" name="months">
+                <option value="">Choose duration</option>
+                <option value="3">3 months</option>
+                <option value="6">6 months</option>
+                <option value="12">12 months</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="calc-members">Number of members <span class="hint">(1 to 6)</span></label>
+              <input type="number" id="calc-members" name="members" min="1" max="6" step="1" value="1">
+            </div>
+            <div class="field">
+              <label for="calc-sports">Sports for each member <span class="hint">(0 to 13)</span></label>
+              <input type="number" id="calc-sports" name="sports" min="0" max="13" step="1" value="2">
+            </div>
+            <div class="field">
+              <label for="calc-gym">Members who use the gym</label>
+              <input type="number" id="calc-gym" name="gym" min="0" max="6" step="1" value="0">
+            </div>
+            <div class="field">
+              <label class="check" for="calc-instructor"><input type="checkbox" id="calc-instructor" name="instructor"> Gym with an instructor</label>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Calculate fee</button>
+          <div id="calc-result" class="result" aria-live="polite" hidden></div>
+          <noscript><p class="note">The calculator needs JavaScript. You can still work out the fee from the table above.</p></noscript>
+        </form>
         <p class="small">These fees are an estimate only. No payment is taken on this website.</p>
       </div>
     </section>
@@ -117,7 +158,7 @@
               <input type="number" id="su-members" name="members" min="1" max="6" step="1" value="1" required>
             </div>
           </div>
-          <fieldset class="field">
+          <fieldset class="field" id="sports-set">
             <legend>Sports you would like to join</legend>
             <div class="check-grid">
               <label class="check" for="sp-1"><input type="checkbox" id="sp-1" name="sports" value="Swimming"> Swimming</label>
@@ -178,5 +219,8 @@
       <p class="copyright">&copy; 2026 The Wonders Arena website project &ndash; CSC-114 Introduction to ICT, Bahria University Islamabad &ndash; Glitch Squad.</p>
     </div>
   </footer>
+  <script src="js/common.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/calculator.js" defer></script>
 </body>
 </html>
