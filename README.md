@@ -75,4 +75,6 @@ Open the live website link above, or download and extract the website ZIP and op
 
 Deliverable 3
 
-The final submission includes the website ZIP, the final report in PDF format and the editable LaTeX report source ZIP.
+The final submission includes the website ZIP, the final report in PDF format, the editable LaTeX report source ZIP, and a 1–2 minute LinkedIn video about the project.
+
+Video: https://lnkd.in/p/gnqFbJiN
